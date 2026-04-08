@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dualview.vcxproj" Id="16409438-f49b-4470-af1f-96c1f8f3e26f" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="petclub.vcxproj" Id="3ac30f6d-e453-4f55-970f-fc3d51394a78" />
+</Solution>

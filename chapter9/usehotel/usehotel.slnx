@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="usehotel.vcxproj" Id="f34cdb17-9277-4aa1-937b-3efbf63e3f5c" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="skippart.vcxproj" Id="ccb362ed-32ff-439d-953e-ce4ab0f7e5d5" />
+</Solution>

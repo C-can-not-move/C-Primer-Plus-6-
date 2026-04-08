@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="r_drive1.vcxproj" Id="f15bd68b-4cb8-447a-89b3-741195d7c1ec" />
+</Solution>

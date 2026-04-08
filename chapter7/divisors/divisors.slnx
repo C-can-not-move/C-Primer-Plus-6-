@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="divisors.vcxproj" Id="e327a016-4569-4ae0-a209-0224d78e086f" />
+</Solution>

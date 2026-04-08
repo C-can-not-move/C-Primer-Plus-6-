@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="qsorter.vcxproj" Id="266691d9-ad48-42b4-afc6-dd92284534ef" />
+</Solution>

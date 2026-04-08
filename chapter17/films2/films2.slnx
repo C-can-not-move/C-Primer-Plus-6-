@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="films2.vcxproj" Id="b6536bdd-f4ed-4ad7-9ca8-74454aa73a5c" />
+</Solution>

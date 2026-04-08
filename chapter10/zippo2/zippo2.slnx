@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zippo2.vcxproj" Id="f318b3f9-4905-49d8-98c5-4ce019032ece" />
+</Solution>

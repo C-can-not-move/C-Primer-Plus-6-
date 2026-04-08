@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="friends.vcxproj" Id="2ee4cc03-28a3-4009-b7bb-f42d5df1fa38" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="fgets3.vcxproj" Id="78714a30-e8e9-4f16-8256-7e76aae7890d" />
+</Solution>

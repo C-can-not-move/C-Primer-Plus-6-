@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="binbit.vcxproj" Id="8d96c563-016d-4413-b9aa-da68bc5df3c5" />
+</Solution>

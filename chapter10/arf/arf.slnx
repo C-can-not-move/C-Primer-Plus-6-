@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="arf.vcxproj" Id="24bf8bd3-cd05-4960-a1b7-88e4de1e05fe" />
+</Solution>
